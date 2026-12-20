@@ -170,15 +170,19 @@ Cô nói **cần thiết nhưng không cần quá để tâm**. Làm nhẹ:
 ### 9.6 Quy trình chọn mô hình
 Xem `mentor-rules.md` mục E (quy tắc 19 đến 24): test không dùng trong huấn luyện, mọi lựa chọn kiến trúc và checkpoint dựa trên validation.
 
-## 10. Độ đo của dự án (chốt 20/12/2026, theo An)
+## 10. Độ đo của dự án (cô chốt 20/12/2026, Claude đối chiếu)
 
-| Vai trò | Độ đo |
+**Cô chốt:** bài toán phân loại dùng nhóm độ đo **accuracy, precision, recall, F1-score, ROC, AUC** (và các độ đo tương tự).
+
+| Độ đo | Cách dùng trong dự án (101 lớp) |
 |---|---|
-| Chọn checkpoint (trên validation, cố định từ trước, hoà thì xét top-1) | **Validation loss** (cross-entropy) |
-| Độ đo chính báo cáo | **Top-1 accuracy**, **Top-5 accuracy**, **Macro F1** |
-| Độ đo phụ | Confusion matrix, precision / recall / F1 từng lớp, các cặp món hay nhầm nhất, thời gian dự đoán, kích thước mô hình |
-| Độ đo phụ (cô nhắc 20/12) | **Đường ROC và AUC** theo kiểu một lớp so với phần còn lại, lấy trung bình macro; vẽ thêm vài lớp tiêu biểu |
-| Tuỳ chọn nếu còn thời gian | Biểu đồ độ tin cậy (calibration) và ngưỡng "không chắc" cho ảnh ngoài lớp |
+| Accuracy | Top-1 accuracy (đoán đúng món đứng đầu). Thêm top-5 vì nhiều món nhìn giống nhau |
+| Precision, Recall, F1 | Tính cho từng lớp rồi lấy trung bình macro; báo cả bảng từng lớp |
+| ROC, AUC | Kiểu một món so với phần còn lại, vẽ trung bình macro và vài lớp tiêu biểu; AUC macro |
+| Bổ sung của nhóm | Confusion matrix, các cặp món hay nhầm nhất, thời gian dự đoán, kích thước mô hình |
+| Không phải độ đo đánh giá | **Validation loss** dùng để chọn checkpoint tốt nhất (chốt từ trước, hoà thì xét top-1) |
 
-Ghi chú: test cân bằng 250 ảnh mỗi lớp nên top-1 gần bằng macro recall; phải giải thích được vì sao vẫn báo cả macro F1 và phân tích từng lớp. Nếu cô chỉ định khác thì sửa mục này. Mọi độ đo tính trên test chỉ chạy **một lần cuối**.
-
+Ghi chú:
+- Test cân bằng 250 ảnh mỗi lớp nên top-1 gần bằng macro recall; phải giải thích vì sao vẫn báo cả macro F1 và phân tích từng lớp.
+- ROC và AUC giờ là **độ đo bắt buộc** (trước đó mình xếp tuỳ chọn). Phải biết vì sao ROC có thể trông quá đẹp khi một lớp so với 100 lớp còn lại.
+- Mọi độ đo trên test chỉ tính **một lần cuối**. Ngưỡng và checkpoint chọn trên validation.

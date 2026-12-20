@@ -169,3 +169,10 @@ Dàn ý từng phần: xem `report-outline.md`.
 
 **Việc cần xác nhận với em trai An:** GPU nào và bao nhiêu VRAM, Python đã cài chưa, còn trống bao nhiêu ổ đĩa (cần ít nhất khoảng 20 GB), có chạy được máy qua đêm không, có tải được dữ liệu 5 GB không.
 **Ảnh hưởng đến phạm vi:** số lớp và loại mô hình sẽ chốt sau khi biết GPU và đo thời gian một epoch thật.
+
+## Máy train (cập nhật 20/12/2026)
+- Máy bàn của em trai An: **NVIDIA GeForce RTX 3070, 8 GB VRAM** (nvidia-smi báo driver 617.42, CUDA 13.4). Windows, dùng chung card cho màn hình (khoảng 0,6 GB đang bị chiếm).
+- RAM khoảng 31,8 GiB. CPU Intel Core i5-14400F (10 nhân). Ổ C trống khoảng 115 GiB, ổ D trống khoảng 194 GiB. Python 3.12.10 (bản duy nhất, đường dẫn `C:\Users\Admin\AppData\Local\Programs\Python\Python312`).
+- Đã xác nhận 20/12: Git đã cài, máy chạy qua đêm được, em cho mượn khoảng 2 tuần (27/12 đến 10/01).
+- Dự kiến (chưa đo, phải đo một epoch thật mới chốt): ResNet-50 hoặc EfficientNet fine-tune ở 224x224 với mixed precision và batch 32 đến 64 vừa 8 GB; ViT cỡ nhỏ fine-tune được nhưng phải giảm batch. Mục tiêu giữ **cả 101 lớp**, nếu quá chậm thì giảm xuống 30 lớp.
+- Khi huấn luyện: đóng bớt ứng dụng nặng (hình nền động, trình duyệt) để giải phóng VRAM.
