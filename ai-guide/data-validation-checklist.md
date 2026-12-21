@@ -128,3 +128,6 @@ Mô hình chỉ biết 101 món đã train. Ảnh không thuộc 101 món (khôn
 - 3 điều kiện kiểm tra sau áp dụng đều đạt.
 - 13 cặp train-test khoảng cách 6 chờ An duyệt (`results/runs/03-exclusions/cap-khoang-cach-6.jpg/.csv`), chưa đưa vào danh sách loại.
 - An duyệt 13 cặp khoảng cách 6 (21/12): cặp 1, 3, 4, 8 là cùng một ảnh (đều cùng lớp), còn lại không trùng (đều khác lớp). Đã thêm 4 ảnh train tương ứng vào `exclusions.csv` (lý do dup_with_test, distance 6, notes manual_review_d6). Danh sách loại chính thức: 143 ảnh, train còn 75.607. `report.md` của Codex vẫn ghi 139 / 75.611 (chưa cập nhật tay).
+
+## K. Chia train/validation (Codex Task 05, 21/12/2026)
+- Chia theo lớp, 10% mỗi lớp làm validation, round(), sắp xếp đường dẫn rồi xáo bằng random.Random(42). Kết quả: train 68.033, val 7.574, test 25.250 (giữ nguyên). File: `data/splits/train.csv, val.csv, test.csv, classes.txt`; script `Food101_CNN/data_check/09_make_split.py`; báo cáo `results/runs/04-split/report.md`. 7/7 kiểm tra đạt.

@@ -50,3 +50,8 @@
 - Q1 gần đúng nhưng nhầm: tiền xử lý là bước cố định cho mọi tập để máy đọc được ảnh (resize, chuẩn hoá), không phải "làm sạch dữ liệu" (làm sạch là bước trước). Tăng cường: đúng ý chống overfitting, nhưng không tạo thêm file, và chỉ cho train.
 - Q2 đúng. Q3 đúng ý chính (bản gần giống nằm ở train và val nên điểm val cao giả). Q4 không biết (chuẩn hoá bằng thống kê tính cả test là rò rỉ thông tin test). Q5 đúng (lật dọc, xoay mạnh), thiếu lý do: ít ai chụp món ngược, ảnh không giống thực tế.
 - 13 cặp d=6: An chọn đúng 4 cặp cùng lớp là trùng.
+
+## 21/12/2026: chia train/validation
+- Câu hỏi: vì sao lưu train.csv/val.csv thay vì chia lại bằng cùng seed ở mỗi máy? An trả lời "đỡ phải chia lại từ đầu" (chỉ đúng về tiện lợi). Ý chính còn thiếu: đảm bảo hai máy dùng đúng cùng danh sách dù khác phiên bản thư viện, hệ điều hành, thứ tự đọc file; không bị đổi ngầm khi danh sách đầu vào đổi; có file để kiểm tra và đưa vào báo cáo.
+
+## 21/12/2026: Bài 05 (HOG + SVM) đã soạn, chờ An đọc và trả lời 6 câu.
