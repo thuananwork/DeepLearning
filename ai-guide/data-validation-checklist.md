@@ -81,3 +81,50 @@ Mô hình chỉ biết 101 món đã train. Ảnh không thuộc 101 món (khôn
 2. Cách xử lý đề xuất: đặt **ngưỡng độ tin cậy** trên xác suất lớn nhất; dưới ngưỡng thì trả "không chắc / ngoài các lớp". Ngưỡng chọn trên **validation**, không bao giờ trên test. Đây là chỗ nối với câu cô hỏi về ngưỡng.
 3. Đo thử bằng một ít ảnh ngoài (không phải món ăn, món ngoài 101 lớp) và báo cáo mô hình phản ứng thế nào. Lưu ý các ảnh này chỉ dùng để quan sát, không dùng để huấn luyện.
 
+
+## H. Kết quả quét dữ liệu 20/12/2026 (`results/runs/02-data-validation/`)
+
+- 101.000 ảnh: 0 ảnh lỗi giải mã, 3 ảnh xám một kênh, ảnh nhỏ nhất 512x122. Cả 101 lớp đúng 750 train và 250 test.
+- Ngoại lai độ sáng và tương phản: 2.638 ảnh bị đánh dấu (phân vị 1% mỗi lớp). Đã có 12 bảng ảnh mẫu để xem bằng mắt.
+- Trùng y hệt (SHA-256): 8 nhóm. 6 nhóm trong train, 2 nhóm giữa train và test (churros, paella, cùng nhãn). **2 nhóm nhãn mâu thuẫn**: một tệp nằm ở omelette và pancakes, một tệp ở prime_rib và steak.
+- Gần trùng (pHash 64 bit): khoảng cách 0 có 108 cặp (68 train-train, 4 test-test, 36 train-test); khoảng cách 8 trở xuống tổng 498 cặp. Khoảng cách lẻ luôn 0 cặp vì mọi mã đều có đúng 32 bit 1 (đặc điểm của pHash, không phải lỗi).
+- Quan sát của Claude khi xem bảng: ở khoảng cách 0 hầu hết là cùng một bức ảnh (lệch nhẹ hoặc nén lại); ở khoảng cách 8 phần lớn là hai ảnh không liên quan. Ngưỡng cuối cùng do An chọn sau khi tự xem.
+- Có ảnh không phải món ăn (ví dụ trang thực đơn trong lớp mussels).
+
+**Đề xuất quy tắc xử lý (chờ An xác nhận trước khi áp dụng):**
+1. Cặp trùng giữa train và test: bỏ bản **ở train**, giữ nguyên test (để test vẫn đúng tập công bố).
+2. Nhóm trùng y hệt có nhãn mâu thuẫn: loại cả hai khỏi train (không biết nhãn nào đúng).
+3. Cặp gần trùng dưới ngưỡng do An chọn: xử lý như trên. Trong train với nhau: giữ một bản, vì ảnh lặp trong train không làm hỏng điểm, chỉ lãng phí.
+4. Ảnh không phải món ăn: loại khỏi train nếu hiển nhiên; ở test chỉ loại khi hiển nhiên không hợp lệ.
+5. Mọi quyết định ghi vào tệp danh sách loại (tên tệp, lý do), không xoá ảnh gốc.
+
+**Xem bảng gần trùng (21/12/2026):**
+- Khoảng cách 0: 20/20 cặp là cùng một ảnh (An và Claude đều thấy).
+- Khoảng cách 4: 15/16 cặp cùng ảnh (An và Claude khớp). Có một cặp khác lớp (french_fries 2214535 và hamburger 2214528) là cùng một bức ảnh có cả hai món: nhãn mơ hồ, ví dụ tốt cho phần phân tích lỗi.
+- Khoảng cách 6: Claude đếm khoảng 8/20 cặp là cùng ảnh (An chưa xem).
+- Khoảng cách 8: An thấy không có cặp nào; Claude thấy khoảng 2/20 (baklava 1979583 và 2186251; samosa 528024 và 529285), cần An xem lại.
+- Hướng chọn ngưỡng: khoảng 4 trở xuống gần như toàn trùng thật. Ngưỡng cuối do An chốt.
+- Số cặp đến khoảng cách 4: train-train 91, test-test 6, train-test 48.
+
+**Xem nhãn mâu thuẫn và ngoại lai (21/12/2026, Claude xem):**
+- Nhãn là **tên thư mục chứa ảnh**. omelette/2619753.jpg và pancakes/2619752.jpg là cùng một tệp (56.091 byte): ảnh có hai đĩa, trên là bánh pancake với sốt dâu rừng, dưới là trứng ốp-lết với khoai chiên, nên cả hai nhãn đều có phần đúng (nhãn mơ hồ vì ảnh có hai món).
+- prime_rib/76271.jpg và steak/97656.jpg cũng là cùng một tệp (114.009 byte): miếng sườn nướng lớn có xương, giống prime_rib hơn, nhưng steak không phải vô lý. Nhãn mơ hồ giữa hai lớp gần nghĩa.
+- Bảng ngoại lai (mỗi bảng 30 ảnh, chỉ xem bảng số 01): quá tối có 1 ảnh gần như đen (bread_pudding/444890.jpg) và vài ảnh tối vẫn nhận ra món; quá sáng có 1 ảnh không phải món ăn (mussels/3139903.jpg, trang thực đơn); tương phản thấp có 2 ảnh khó nhận ra món (baklava/3236360.jpg, baklava/3681797.jpg). Còn lại dùng được. Một ảnh có thể bị đánh dấu ở nhiều lý do (mussels/1525733, pho/2572556, hot_dog/707784...).
+- Kết luận tạm: phần lớn ảnh bị đánh dấu ngoại lai vẫn dùng được; **không loại theo độ sáng một mình**, chỉ loại ảnh hỏng thấy rõ sau khi người duyệt.
+
+## I. Quyết định chốt ngày 21/12/2026 (An đồng ý)
+
+1. **Ngưỡng gần trùng:** khoảng cách pHash Hamming **≤ 4** (kèm trùng y hệt SHA-256). Lý do: qua mẫu An xem, tỉ lệ cặp thật sự trùng là 20/20 ở khoảng cách 0, 15/16 ở 4, 8/20 ở 6, khoảng 2/20 ở 8. Ngưỡng cao hơn sẽ loại nhầm nhiều ảnh bình thường.
+2. Các cặp khoảng cách 6 giữa train và test: An **xem từng cặp** rồi quyết.
+3. **Cặp trùng giữa train và test:** bỏ bản ở train, giữ nguyên test.
+4. **Nhóm nhãn mâu thuẫn:** loại tất cả khỏi train.
+5. **Ảnh ngoại lai:** không loại theo độ sáng. Chỉ loại ảnh hỏng thấy rõ sau khi An duyệt.
+6. **Mở rộng của Claude (suy ra từ các luật trên, An cần biết):** (a) trùng trong train với nhau cùng nhãn: giữ một bản (bản có đường dẫn nhỏ nhất theo thứ tự chữ), bỏ các bản còn lại; (b) một cụm trùng trong train chứa nhiều nhãn khác nhau: loại cả cụm; (c) cặp trùng trong test với nhau: giữ nguyên test, chỉ báo cáo số lượng.
+7. Danh sách loại bỏ chính thức lưu ở `data/splits/exclusions.csv` (có tên tệp, lớp, tập, lý do, ảnh bạn cặp, khoảng cách). Không xoá hay sửa `data/raw`.
+
+## J. Kết quả Codex Task 04 (21/12/2026)
+- Danh sách loại chính thức: `data/splits/exclusions.csv`, 139 ảnh train (48 trùng với test, 4 trùng y hệt khác nhãn, 2 thuộc cụm gần trùng khác nhãn, 85 trùng trong cụm train cùng nhãn). Train còn 75.611 ảnh (từ 75.750). Test giữ nguyên 25.250 ảnh.
+- Test có 6 cặp trùng theo tiêu chí, giữ nguyên, chỉ báo cáo (`results/runs/03-exclusions/test_duplicate_pairs.csv`).
+- 3 điều kiện kiểm tra sau áp dụng đều đạt.
+- 13 cặp train-test khoảng cách 6 chờ An duyệt (`results/runs/03-exclusions/cap-khoang-cach-6.jpg/.csv`), chưa đưa vào danh sách loại.
+- An duyệt 13 cặp khoảng cách 6 (21/12): cặp 1, 3, 4, 8 là cùng một ảnh (đều cùng lớp), còn lại không trùng (đều khác lớp). Đã thêm 4 ảnh train tương ứng vào `exclusions.csv` (lý do dup_with_test, distance 6, notes manual_review_d6). Danh sách loại chính thức: 143 ảnh, train còn 75.607. `report.md` của Codex vẫn ghi 139 / 75.611 (chưa cập nhật tay).

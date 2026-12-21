@@ -1,0 +1,5 @@
+sha256,path,class,split,group_size,categories,label_conflict
+24a7003393e446af26422ce6b4e08224d02ba92f54a86a42ec65ea9044f4e0b7,data/raw/food-101/images/omelette/2619753.jpg,omelette,train,2,train_train,1
+24a7003393e446af26422ce6b4e08224d02ba92f54a86a42ec65ea9044f4e0b7,data/raw/food-101/images/pancakes/2619752.jpg,pancakes,train,2,train_train,1
+a9da5a645cb2c9f28cbe90ede5b09ed31ce27180dd5b42920dad46d8c988077b,data/raw/food-101/images/prime_rib/76271.jpg,prime_rib,train,2,train_train,1
+a9da5a645cb2c9f28cbe90ede5b09ed31ce27180dd5b42920dad46d8c988077b,data/raw/food-101/images/steak/97656.jpg,steak,train,2,train_train,1

@@ -1,0 +1,7 @@
+path_a,class_a,path_b,class_b,distance,sha256_exact
+data/raw/food-101/images/apple_pie/1461580.jpg,apple_pie,data/raw/food-101/images/apple_pie/1469191.jpg,apple_pie,0,0
+data/raw/food-101/images/baklava/3158779.jpg,baklava,data/raw/food-101/images/baklava/3158786.jpg,baklava,2,0
+data/raw/food-101/images/beef_tartare/50022.jpg,beef_tartare,data/raw/food-101/images/beef_tartare/50036.jpg,beef_tartare,0,0
+data/raw/food-101/images/frozen_yogurt/610008.jpg,frozen_yogurt,data/raw/food-101/images/frozen_yogurt/610025.jpg,frozen_yogurt,2,0
+data/raw/food-101/images/spaghetti_bolognese/476276.jpg,spaghetti_bolognese,data/raw/food-101/images/spaghetti_bolognese/585440.jpg,spaghetti_bolognese,0,0
+data/raw/food-101/images/strawberry_shortcake/587260.jpg,strawberry_shortcake,data/raw/food-101/images/strawberry_shortcake/587263.jpg,strawberry_shortcake,0,0

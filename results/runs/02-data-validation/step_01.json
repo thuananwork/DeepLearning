@@ -1,0 +1,27 @@
+{
+  "seconds": 736.13,
+  "workers": 3,
+  "seed": 42,
+  "images": 101000,
+  "unreadable": 0,
+  "non_three_channel": 3,
+  "smallest": [
+    [
+      "data/raw/food-101/images/macarons/3247436.jpg",
+      512,
+      122
+    ],
+    [
+      "data/raw/food-101/images/chicken_wings/1009927.jpg",
+      512,
+      140
+    ],
+    [
+      "data/raw/food-101/images/pad_thai/753725.jpg",
+      512,
+      165
+    ]
+  ],
+  "average_gray": 118.13208328130376,
+  "average_gray_std": 59.45760042225569
+}

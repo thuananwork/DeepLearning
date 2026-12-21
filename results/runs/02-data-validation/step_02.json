@@ -1,0 +1,17 @@
+{
+  "seconds": 6.016,
+  "workers": 3,
+  "seed": 42,
+  "counts": {
+    "qua-toi": 1010,
+    "qua-sang": 1010,
+    "tuong-phan-thap": 1010
+  },
+  "samples": {
+    "qua-toi": 101,
+    "qua-sang": 101,
+    "tuong-phan-thap": 101
+  },
+  "unique_images": 2638,
+  "sheets": 12
+}

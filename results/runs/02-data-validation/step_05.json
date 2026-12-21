@@ -1,0 +1,10 @@
+{
+  "seconds": 2.201,
+  "workers": 3,
+  "seed": 42,
+  "classes": 101,
+  "train": 75750,
+  "test": 25250,
+  "mismatched": 0,
+  "unknown": 0
+}

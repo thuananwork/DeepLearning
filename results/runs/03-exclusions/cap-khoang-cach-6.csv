@@ -1,0 +1,14 @@
+number,path_a,path_b,split_a,split_b,class_a,class_b
+1,data/raw/food-101/images/beef_carpaccio/3049536.jpg,data/raw/food-101/images/beef_carpaccio/3289048.jpg,train,test,beef_carpaccio,beef_carpaccio
+2,data/raw/food-101/images/beef_tartare/1933491.jpg,data/raw/food-101/images/chicken_curry/921415.jpg,train,test,beef_tartare,chicken_curry
+3,data/raw/food-101/images/beet_salad/1855818.jpg,data/raw/food-101/images/beet_salad/1855829.jpg,train,test,beet_salad,beet_salad
+4,data/raw/food-101/images/croque_madame/1306940.jpg,data/raw/food-101/images/croque_madame/1018845.jpg,train,test,croque_madame,croque_madame
+5,data/raw/food-101/images/french_fries/3308469.jpg,data/raw/food-101/images/lobster_bisque/3560936.jpg,train,test,french_fries,lobster_bisque
+6,data/raw/food-101/images/french_toast/3010575.jpg,data/raw/food-101/images/foie_gras/2868209.jpg,train,test,french_toast,foie_gras
+7,data/raw/food-101/images/hot_and_sour_soup/1608936.jpg,data/raw/food-101/images/carrot_cake/804393.jpg,train,test,hot_and_sour_soup,carrot_cake
+8,data/raw/food-101/images/macaroni_and_cheese/1147203.jpg,data/raw/food-101/images/macaroni_and_cheese/3108607.jpg,train,test,macaroni_and_cheese,macaroni_and_cheese
+9,data/raw/food-101/images/macaroni_and_cheese/3403019.jpg,data/raw/food-101/images/hummus/937463.jpg,train,test,macaroni_and_cheese,hummus
+10,data/raw/food-101/images/pancakes/3877577.jpg,data/raw/food-101/images/hummus/1340786.jpg,train,test,pancakes,hummus
+11,data/raw/food-101/images/ravioli/161246.jpg,data/raw/food-101/images/bread_pudding/3835031.jpg,train,test,ravioli,bread_pudding
+12,data/raw/food-101/images/risotto/399501.jpg,data/raw/food-101/images/clam_chowder/3661617.jpg,train,test,risotto,clam_chowder
+13,data/raw/food-101/images/tuna_tartare/284901.jpg,data/raw/food-101/images/carrot_cake/804393.jpg,train,test,tuna_tartare,carrot_cake

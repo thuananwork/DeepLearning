@@ -1,0 +1,14 @@
+{
+  "seconds": 1244.023,
+  "workers": 3,
+  "seed": 42,
+  "groups": 8,
+  "images": 16,
+  "categories": {
+    "train_train": 6,
+    "test_test": 0,
+    "train_test": 2
+  },
+  "conflict_groups": 2,
+  "errors": 0
+}

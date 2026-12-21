@@ -1,0 +1,83 @@
+{
+  "seconds": 467.41,
+  "workers": 3,
+  "seed": 42,
+  "hashed": 101000,
+  "errors": 0,
+  "pairs_le8": 498,
+  "counts": {
+    "0": {
+      "train_train": 68,
+      "test_test": 4,
+      "train_test": 36,
+      "unknown": 0
+    },
+    "1": {
+      "train_train": 0,
+      "test_test": 0,
+      "train_test": 0,
+      "unknown": 0
+    },
+    "2": {
+      "train_train": 13,
+      "test_test": 2,
+      "train_test": 6,
+      "unknown": 0
+    },
+    "3": {
+      "train_train": 0,
+      "test_test": 0,
+      "train_test": 0,
+      "unknown": 0
+    },
+    "4": {
+      "train_train": 10,
+      "test_test": 0,
+      "train_test": 6,
+      "unknown": 0
+    },
+    "5": {
+      "train_train": 0,
+      "test_test": 0,
+      "train_test": 0,
+      "unknown": 0
+    },
+    "6": {
+      "train_train": 16,
+      "test_test": 1,
+      "train_test": 13,
+      "unknown": 0
+    },
+    "7": {
+      "train_train": 0,
+      "test_test": 0,
+      "train_test": 0,
+      "unknown": 0
+    },
+    "8": {
+      "train_train": 178,
+      "test_test": 21,
+      "train_test": 124,
+      "unknown": 0
+    },
+    "9": {
+      "train_train": 0,
+      "test_test": 0,
+      "train_test": 0,
+      "unknown": 0
+    },
+    "10": {
+      "train_train": 2022,
+      "test_test": 233,
+      "train_test": 1353,
+      "unknown": 0
+    }
+  },
+  "samples": {
+    "0": 20,
+    "2": 20,
+    "4": 16,
+    "6": 20,
+    "8": 20
+  }
+}

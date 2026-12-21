@@ -1,0 +1,4 @@
+path,class,split,decoded,format,mode,width,height,bytes,mean_gray,std_gray,error
+data/raw/food-101/images/bread_pudding/1375816.jpg,bread_pudding,train,1,JPEG,L,412,512,10385,21.52002427184466,57.91843447340526,
+data/raw/food-101/images/lasagna/3787908.jpg,lasagna,train,1,JPEG,L,512,348,23119,138.64180360991378,43.1595045615164,
+data/raw/food-101/images/steak/1340977.jpg,steak,train,1,JPEG,L,510,512,33390,137.202064185049,66.40243606370022,
