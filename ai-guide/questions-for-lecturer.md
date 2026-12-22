@@ -24,3 +24,6 @@ Cập nhật 14/12/2026. Gạch bỏ câu nào đã có câu trả lời và ghi
    - Trả lời (An nói): ý cô là so sánh có và không có BatchNorm, chứng minh trên tập validation.
 11. (20/12) Cô nói cần kiểm tra dữ liệu **nằm ngoài các lớp đã train** và loại dữ liệu khác với các lớp đó. Ý cô là (a) làm sạch tập dữ liệu: loại ảnh không phải món ăn hoặc không thuộc lớp nào trong 101 lớp, hay (b) xử lý ảnh lạ khi dùng mô hình (demo, dự đoán): trả "không chắc chắn / ngoài các lớp" thay vì ép vào một trong 101 lớp? Với tập test của Food-101 đã được duyệt tay, có được loại thêm ảnh không và dựa vào tiêu chí nào?
    - Giả định tạm của Claude: cả (a) và (b) đều làm. Xem `data-validation-checklist.md` mục G.
+
+12. (22/12/2026) Thông báo Classroom mới chỉ ghi: nộp slide thuyết trình trước 10/01/2027, nộp báo cáo đã chỉnh sửa trước 01/02/2027 tại cổng Viện. Vậy file Word báo cáo đầy đủ có phải nộp lên Classroom trước 10/01 không, hay chỉ nộp một lần ở cổng sau khi chỉnh theo cô?
+   - Trả lời: (chưa hỏi). Giả định tạm: vẫn viết xong Word trước 10/01 và sẵn sàng nộp nếu cô yêu cầu.

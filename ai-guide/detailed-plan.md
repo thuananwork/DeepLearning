@@ -1,6 +1,6 @@
 # Kế hoạch chi tiết đồ án Mạng nơ-ron và Học sâu (Team 08)
 
-> Lập ngày 13/12/2026. Hạn: **slide + Word lên Classroom trước 10/01/2027**, **báo cáo chốt lên cổng Viện trước 01/02/2027**.
+> Lập ngày 13/12/2026. Hạn (cập nhật 22/12/2026 theo thông báo Classroom): **nộp slide thuyết trình lên Classroom trước 10/01/2027**, **nộp báo cáo đã chỉnh sửa lên cổng Viện sau đại học trước 01/02/2027**. Thông báo mới không nhắc nộp file Word lên Classroom, chờ xác nhận với cô (câu 12).
 > Làm việc theo `mentor-rules.md`: Claude dạy từ số 0, không nhảy bước, kiểm tra hiểu sau mỗi bước.
 > Mốc ngày theo tuần (Chủ nhật), có thể dịch chuyển nếu bài lab khác chiếm thời gian. Bài lab Module 3 (CNN) vẫn đang làm song song, nên nhóm cần chừa đệm.
 
@@ -63,7 +63,7 @@
 - Làm slide theo các phần của báo cáo (vấn đề, dữ liệu, phương pháp, đánh giá, kết luận).
 - Làm file Word tóm tắt, tự viết bằng lời của nhóm.
 - Luyện vấn đáp: Claude đóng vai discussant hỏi, An trả lời. Xem danh sách câu hỏi mẫu bên dưới.
-- **Nộp Classroom trước 10/01/2027.**
+- **Nộp slide lên Classroom trước 10/01/2027.** Báo cáo Word vẫn phải xong để thuyết trình và vấn đáp (có thể phải nộp kèm, chờ cô xác nhận).
 
 ## Giai đoạn 5: Chỉnh sửa và nộp báo cáo (10/01 đến 01/02)
 
@@ -129,7 +129,7 @@ Cô đã cho sẵn tập train và tập test riêng. **Test tuyệt đối khô
 
 ## Cập nhật 14/12/2026: mốc mới sau khi cô trả lời
 
-- **Báo cáo đầy đủ (Word, An tự viết) và slide cùng nộp Classroom trước 10/01/2027.**
+- **Slide nộp Classroom trước 10/01/2027.** Báo cáo đầy đủ (Word, An tự viết) vẫn viết xong trước ngày này vì cô hỏi theo báo cáo; có phải nộp Word lên Classroom hay không thì chờ cô xác nhận.
 - **Thuyết trình ngày 17/01/2027.**
 - Sau khi cô chấm, chỉnh sửa và nộp bản chốt cổng Viện trước 01/02/2027.
 
@@ -141,7 +141,7 @@ Cô đã cho sẵn tập train và tập test riêng. **Test tuyệt đối khô
 | 1 (20/12 đến 27/12) | Mục 3 Chuẩn bị dữ liệu, kể cả "Data validation" |
 | 2 (27/12 đến 03/01) | Mục 4 Phương pháp, kể cả khai báo độ đo; mục 2 Tổng quan tài liệu |
 | 3 (03/01 đến 07/01) | Mục 5 Kết quả, mục 6 Kết luận |
-| 4 (07/01 đến 10/01) | Rà soát, trang bìa, abstract, phụ lục, làm slide, **nộp Classroom** |
+| 4 (07/01 đến 10/01) | Rà soát, trang bìa, abstract, phụ lục, làm slide, **nộp slide Classroom** |
 | 10/01 đến 17/01 | Luyện vấn đáp (Claude đóng vai discussant), **thuyết trình 17/01** |
 | 17/01 đến 01/02 | Chỉnh sửa theo cô, **nộp cổng Viện** |
 
@@ -176,3 +176,12 @@ Dàn ý từng phần: xem `report-outline.md`.
 - Đã xác nhận 20/12: Git đã cài, máy chạy qua đêm được, em cho mượn khoảng 2 tuần (27/12 đến 10/01).
 - Dự kiến (chưa đo, phải đo một epoch thật mới chốt): ResNet-50 hoặc EfficientNet fine-tune ở 224x224 với mixed precision và batch 32 đến 64 vừa 8 GB; ViT cỡ nhỏ fine-tune được nhưng phải giảm batch. Mục tiêu giữ **cả 101 lớp**, nếu quá chậm thì giảm xuống 30 lớp.
 - Khi huấn luyện: đóng bớt ứng dụng nặng (hình nền động, trình duyệt) để giải phóng VRAM.
+
+## Kế hoạch từ 23/12/2026 (sau rà soát đối lập)
+1. 23/12: push .gitattributes và README; An duyệt 4 ảnh ngoại lai; tạo token GitHub giới hạn một repo, hạn 14 đến 30 ngày; clone về máy desktop (D:\DeepLearning).
+2. 23 đến 24/12: Codex Task 06 trên desktop: môi trường CUDA, tải Food-101, kiểm tra kích thước file khớp laptop, benchmark dataloader và ResNet-50 (đo giây mỗi epoch), quyết định 101 hay 30 lớp.
+3. 24 đến 26/12: An đọc Bài 05 trả lời 6 câu, trả nợ câu 4 Bài 04. Chạy HOG + SVM trên desktop (10 nhân). Song song học Bài 06 (neural network, loss, gradient) rồi Bài 07 (CNN).
+4. 27/12 đến 03/01: CNN tự xây, transfer learning (ResNet-50 hoặc EfficientNet), ViT nhẹ. Mỗi mô hình: chọn trên validation, ghi bảng so sánh. Test không đụng.
+5. 03 đến 07/01: chốt mô hình, chạy test một lần, ROC/AUC/threshold, Grad-CAM, phân tích món nhầm.
+6. 07 đến 10/01: slide, hoàn thiện báo cáo Word (An tự viết), nộp slide Classroom. 10 đến 17/01 luyện vấn đáp, thuyết trình 17/01. Chỉnh sửa và nộp cổng Viện trước 01/02.
+Rủi ro lớn nhất: chạy thí nghiệm nhanh hơn việc hiểu. Quy tắc: mỗi thí nghiệm lớn phải sau bài học tương ứng và An trả lời được câu kiểm tra.

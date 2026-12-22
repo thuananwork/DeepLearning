@@ -131,3 +131,12 @@ Mô hình chỉ biết 101 món đã train. Ảnh không thuộc 101 món (khôn
 
 ## K. Chia train/validation (Codex Task 05, 21/12/2026)
 - Chia theo lớp, 10% mỗi lớp làm validation, round(), sắp xếp đường dẫn rồi xáo bằng random.Random(42). Kết quả: train 68.033, val 7.574, test 25.250 (giữ nguyên). File: `data/splits/train.csv, val.csv, test.csv, classes.txt`; script `Food101_CNN/data_check/09_make_split.py`; báo cáo `results/runs/04-split/report.md`. 7/7 kiểm tra đạt.
+
+## L. Rà soát đối lập toàn dự án (23/12/2026)
+Kết luận: dữ liệu và bản chia đạt, cho phép chuyển sang bước huấn luyện. Tự kiểm tra độc lập (không dùng báo cáo của Codex): train 68.033, val 7.574, test 25.250; không có giao nhau; train+val+143 loại đúng bằng train chính thức 75.750; test đúng bằng test chính thức; không có đường dẫn trùng trong từng tập; nhãn khớp thư mục và classes.txt; mỗi lớp train 665 đến 675, val 74 đến 75, test 250; mẫu 1.500 đường dẫn đều tồn tại.
+Hạn chế phải ghi trong báo cáo (số cặp gần trùng còn lại sau khi chia, tính từ duplicates_near.csv):
+- train-val: 5 cặp khoảng cách 6, 31 cặp khoảng cách 8. train-test: 9 cặp khoảng cách 6 (An duyệt đều không trùng), 114 cặp khoảng cách 8. val-test: 10 cặp khoảng cách 8. test-test: 6 cặp trùng (4 trùng y hệt, 2 khoảng cách 2), giữ nguyên.
+- Theo tỉ lệ ước từ mẫu 20 cặp mỗi mức (khoảng 10% ở khoảng cách 8), còn khoảng 3 cặp trùng thật train-val và khoảng 11 cặp train-test. Mức ảnh hưởng rất nhỏ (dưới 0,05% test) nhưng không bằng 0.
+- Ngưỡng 4 dựa trên mẫu nhỏ (16 đến 20 cặp mỗi mức) do một người xem. pHash không bắt được ảnh cùng món chụp khác góc hoặc cắt khác.
+- Nhiễu nhãn của tập train Food-101 (cố ý) vẫn còn. Mới xem 3 trong 12 bảng ngoại lai; 4 ảnh nghi hỏng/không phải món ăn (bread_pudding/444890, mussels/3139903, baklava/3236360, baklava/3681797) chưa được An duyệt nên chưa loại.
+Đã sửa: thêm .gitattributes (LF cho csv, py, md, txt), cập nhật README, thêm quy tắc khóa test vào codex-conventions.

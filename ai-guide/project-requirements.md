@@ -101,7 +101,7 @@ Bản dịch đầy đủ nằm ở `final-project-ban-dich.md`. Chỗ nào file
 
 | Việc | Hạn | Nơi nộp |
 |---|---|---|
-| Slide thuyết trình (kèm file Word) | **trước 10/01/2027** | Classroom |
+| Slide thuyết trình | **trước 10/01/2027** | Classroom (thông báo 22/12/2026 chỉ nhắc slide, chưa rõ có nộp Word kèm không) |
 | Báo cáo đã chỉnh sửa (bản chốt) | **trước 01/02/2027** | Cổng nộp bài của Viện sau đại học |
 
 Còn khoảng 4 tuần đến hạn slide và 7 tuần đến hạn báo cáo (tính từ 13/12/2026). Slide nộp trước, sau khi cô chấm và yêu cầu chỉnh sửa thì mới tổng hợp bản chốt.
@@ -110,7 +110,7 @@ Còn khoảng 4 tuần đến hạn slide và 7 tuần đến hạn báo cáo (t
 - Đến ~20/12: chốt đề tài, phạm vi, non-goals, bộ dữ liệu (đọc license).
 - ~20/12 đến 27/12: kiểm chứng dữ liệu (máy rồi người), chia tập, baseline.
 - ~27/12 đến 04/01: huấn luyện mô hình deep learning, ghi lại ý nghĩa từng tham số, chạy nhiều seed.
-- ~04/01 đến 10/01: đánh giá, phân tích kết luận, làm slide + file Word, nộp Classroom.
+- ~04/01 đến 10/01: đánh giá, phân tích kết luận, làm slide + hoàn thiện file Word, nộp slide Classroom.
 - 10/01 đến 01/02: chỉnh theo yêu cầu của cô, viết báo cáo bản chốt, nộp cổng Viện.
 
 ---
@@ -183,10 +183,10 @@ Còn khoảng 4 tuần đến hạn slide và 7 tuần đến hạn báo cáo (t
 | 4 | Giảm số lớp, số ảnh; bao nhiêu seed | Được giảm. Nhóm đề xuất (xem `topic-food101.md` mục 9) |
 | 5 | ViT và demo web | **Có cần thiết nhưng không cần quá để tâm** |
 | 6 | Dùng AI | **Tự viết hết** báo cáo, nhưng được hỗ trợ |
-| 7 | File Word trên Classroom | Là **bản báo cáo đầy đủ**, An tự viết, Claude chỉ đưa dàn ý và hướng dẫn |
+| 7 | File Word trên Classroom | Là **bản báo cáo đầy đủ**, An tự viết, Claude chỉ đưa dàn ý và hướng dẫn (cô trả lời trước đó; thông báo Classroom 22/12/2026 chỉ nhắc nộp slide, xem câu 12) |
 | 8 | Ngày thuyết trình | **17/01/2027** |
 
 ### 11.3 Hệ quả đối với mốc thời gian
-- **Báo cáo đầy đủ (Word) và slide cùng nộp Classroom trước 10/01/2027.** Vậy phải viết báo cáo song song với làm thí nghiệm, không để cuối.
+- **Slide nộp Classroom trước 10/01/2027.** Báo cáo Word đầy đủ vẫn cần xong trước ngày này (cô hỏi theo báo cáo, thuyết trình 17/01), nên vẫn viết song song với làm thí nghiệm, không để cuối. Có nộp Word lên Classroom hay không: chờ cô xác nhận (câu 12).
 - Thuyết trình ngày **17/01/2027**.
-- Sau khi cô chấm sẽ yêu cầu chỉnh sửa, bản chốt nộp cổng Viện trước **01/02/2027**.
+- Sau khi cô chấm sẽ yêu cầu chỉnh sửa, báo cáo đã chỉnh sửa nộp cổng Viện sau đại học trước **01/02/2027**.

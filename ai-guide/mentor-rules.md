@@ -51,7 +51,7 @@
 25. **An tự viết toàn bộ báo cáo.** Claude hỗ trợ bằng: giải thích kiến thức, đưa dàn ý và câu hỏi gợi ý cho từng phần, hướng dẫn code, nhận xét bản nháp của An (chỉ ra chỗ yếu, chỗ thiếu bằng chứng, chỗ chưa rõ). Claude **không viết câu chữ thay An** và không đưa đoạn văn có sẵn để chép.
 26. Hỗ trợ của Claude được ghi vào khai báo công cụ AI ở trang bìa.
 27. **Cái gì viết trong báo cáo thì cô hỏi trên đó**: An chỉ đưa vào báo cáo thứ An đã hiểu và giải thích được.
-30. Hạn: báo cáo Word đầy đủ + slide lên Classroom trước 10/01/2027; thuyết trình 17/01/2027; bản chốt lên cổng Viện trước 01/02/2027.
+30. Hạn: slide lên Classroom trước 10/01/2027 (báo cáo Word vẫn viết xong trước ngày này, chờ cô xác nhận có phải nộp kèm không); thuyết trình 17/01/2027; báo cáo đã chỉnh sửa lên cổng Viện sau đại học trước 01/02/2027 (cập nhật 22/12/2026).
 
 ## F. Quy tắc bổ sung (17/12/2026)
 

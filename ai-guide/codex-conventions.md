@@ -20,3 +20,8 @@ Bạn đang giúp một học viên thạc sĩ làm đồ án môn Mạng nơ-ro
 - Mỗi lần chạy lưu vào `results\runs\<tên-lần-chạy>\`: cấu hình, seed, log, kết quả.
 - Cuối cùng in ra một **tóm tắt ngắn** để học viên dán lại cho người hướng dẫn.
 - Có lỗi hoặc điều không chắc thì **nói thẳng**, không đoán, không che.
+
+## Khóa tập test trong code (thêm 23/12/2026)
+- Mọi script huấn luyện, chọn tham số, chọn checkpoint chỉ được đọc `data/splits/train.csv` và `data/splits/val.csv`.
+- `data/splits/test.csv` chỉ được đọc bởi một script riêng cho bước kết luận (ví dụ `final_test.py`), chạy một lần với mô hình đã chốt, và script này ghi lại thời điểm chạy vào báo cáo.
+- Không giải mã ảnh test trong các bước benchmark hay thử nghiệm.

@@ -1,0 +1,9 @@
+# Giữ kết thúc dòng LF cho file văn bản trên mọi máy (tránh khác nhau giữa Windows và Linux)
+* text=auto
+*.csv text eol=lf
+*.py text eol=lf
+*.md text eol=lf
+*.txt text eol=lf
+*.docx binary
+*.pdf binary
+*.jpg binary
