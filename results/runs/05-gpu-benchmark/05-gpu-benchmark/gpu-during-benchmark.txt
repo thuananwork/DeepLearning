@@ -1,2 +1,0 @@
-﻿timestamp, utilization.gpu [%], memory.used [MiB], clocks.current.graphics [MHz], power.draw [W], temperature.gpu
-2026/12/23 01:35:26.549, 99 %, 4130 MiB, 1950 MHz, 157.99 W, 62
