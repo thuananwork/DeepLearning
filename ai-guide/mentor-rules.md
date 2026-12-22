@@ -73,3 +73,4 @@
 43. **Câu cô hỏi trong buổi học được ghi vào danh sách vấn đáp** trong `detailed-plan.md` để luyện về sau. Ví dụ: câu về ngưỡng (threshold) ngày 20/12/2026.
 44. **Trước khi `git add` phải kiểm tra đang đứng đúng thư mục dự án:** chạy `git rev-parse --show-toplevel`, kết quả phải là thư mục `...\DoAnMonHoc\DeepLearning`. Trong `cmd`, lệnh `cd` không đổi ổ đĩa nếu thiếu `/d`. (Sự cố 20/12/2026: `git init` chạy nhầm ở thư mục người dùng `C:\Users\Admin`, git quét cả thư mục cá nhân và chạy rất lâu. May là chưa commit, chưa push.)
 
+45. (23/12/2026) Khi giao Codex việc dự kiến chạy hơn khoảng 5 phút: Claude (a) ghi ước lượng thời gian và nút cổ chai, (b) đưa kèm một lệnh PowerShell theo dõi tiến độ đọc `progress.txt` (phần trăm, thời gian đã chạy, còn lại, giờ xong dự kiến), (c) bắt Codex ghi `progress.txt` theo định dạng trong `codex-conventions.md`. Ước lượng ETA tuyến tính nên chỉ chính xác khi các phần có khối lượng đều nhau; nếu không thì dùng trọng số.

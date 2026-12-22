@@ -1,0 +1,70 @@
+{
+  "seed": 42,
+  "root": "D:\\DeepLearning",
+  "run": "D:\\DeepLearning\\results\\runs\\05-gpu-benchmark",
+  "train_images": 68033,
+  "classes": 101,
+  "input_size": 224,
+  "loader_batch": 64,
+  "loader_workers": [
+    4,
+    8,
+    10
+  ],
+  "loader_images": 3008,
+  "model": "resnet50",
+  "weights": null,
+  "model_batches": [
+    32,
+    64
+  ],
+  "warmup_steps": 10,
+  "timed_steps": 50,
+  "amp": "float16",
+  "memory_format": "channels_last",
+  "cudnn_benchmark": true,
+  "note": "Benchmark tốc độ; không đảm bảo bitwise deterministic; không chọn checkpoint",
+  "optimizer": {
+    "name": "SGD",
+    "lr": 0.01,
+    "momentum": 0.9,
+    "weight_decay": 0.0001
+  },
+  "loss": "CrossEntropyLoss",
+  "grad_scaler_init_scale": 1024,
+  "loader_warmup_batches": 4,
+  "prefetch_factor": 2,
+  "pin_memory": true,
+  "persistent_workers": true,
+  "main_torch_threads": 4,
+  "worker_torch_threads": 1,
+  "transforms": {
+    "RandomResizedCrop": {
+      "size": 224,
+      "scale": [
+        0.5,
+        1.0
+      ]
+    },
+    "RandomHorizontalFlip": {
+      "p": 0.5
+    },
+    "ColorJitter": [
+      0.2,
+      0.2
+    ],
+    "ToTensor": true,
+    "Normalize": {
+      "mean": [
+        0.485,
+        0.456,
+        0.406
+      ],
+      "std": [
+        0.229,
+        0.224,
+        0.225
+      ]
+    }
+  }
+}

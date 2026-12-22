@@ -1,0 +1,168 @@
+{
+  "seed": 42,
+  "root": "D:/DeepLearning",
+  "started_at": "2026-12-23T02:23:30.394259+07:00",
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "executable": "D:\\DeepLearning\\.venv\\Scripts\\python.exe",
+  "torch": "2.10.0+cu128",
+  "torchvision": "0.25.0+cu128",
+  "cuda": "12.8",
+  "cudnn": 91002,
+  "torch_threads": 4,
+  "default_matmul_tf32": false,
+  "cudnn_allow_tf32": true,
+  "cudnn_deterministic": false,
+  "bf16_supported": true,
+  "device": "_CudaDeviceProperties(name='NVIDIA GeForce RTX 3070', major=8, minor=6, total_memory=8191MB, multi_processor_count=46, uuid=43013d1b-dd5d-be9f-14bd-32c55d56e4f0, pci_bus_id=1, pci_device_id=0, pci_domain_id=0, L2_cache_size=4MB)",
+  "input_size": [
+    3,
+    224,
+    224
+  ],
+  "num_classes": 101,
+  "weights": null,
+  "warmup_steps": 10,
+  "total_measurements": 10,
+  "matmul_fifth": "default",
+  "optimizer": {
+    "name": "SGD",
+    "lr": 0.01,
+    "momentum": 0.9,
+    "weight_decay": 0.0001
+  },
+  "grad_scaler_init_scale": 1024,
+  "sampler_interval_seconds": 1,
+  "reason_prefix": "clocks_event_reasons",
+  "reason_fields": [
+    "clocks_event_reasons.gpu_idle",
+    "clocks_event_reasons.applications_clocks_setting",
+    "clocks_event_reasons.sw_power_cap",
+    "clocks_event_reasons.hw_slowdown",
+    "clocks_event_reasons.hw_thermal_slowdown",
+    "clocks_event_reasons.hw_power_brake_slowdown",
+    "clocks_event_reasons.sw_thermal_slowdown",
+    "clocks_event_reasons.sync_boost",
+    "clocks_event_reasons.board_limit",
+    "clocks_event_reasons.reliability"
+  ],
+  "idle": {
+    "name": "NVIDIA GeForce RTX 3070",
+    "driver_version": "617.42",
+    "pstate": "P8",
+    "clocks.sm": "210 MHz",
+    "clocks.max.sm": "2100 MHz",
+    "clocks.mem": "405 MHz",
+    "clocks.max.mem": "7001 MHz",
+    "power.draw": "10.25 W",
+    "power.limit": "220.00 W",
+    "temperature.gpu": "44",
+    "utilization.gpu": "11 %",
+    "memory.used": "621 MiB",
+    "pcie.link.gen.current": "1",
+    "pcie.link.width.current": "16",
+    "clocks_event_reasons.active": "0x0000000000000001"
+  },
+  "measurements": [
+    {
+      "id": "a1",
+      "label": "float32 TF32 mặc định",
+      "kind": "matmul",
+      "n": 4096,
+      "dtype": "float32",
+      "tf32": false,
+      "steps": 50
+    },
+    {
+      "id": "a2",
+      "label": "float32 TF32=True",
+      "kind": "matmul",
+      "n": 4096,
+      "dtype": "float32",
+      "tf32": true,
+      "steps": 50
+    },
+    {
+      "id": "a3",
+      "label": "float32 TF32=False",
+      "kind": "matmul",
+      "n": 4096,
+      "dtype": "float32",
+      "tf32": false,
+      "steps": 50
+    },
+    {
+      "id": "a4",
+      "label": "float16",
+      "kind": "matmul",
+      "n": 4096,
+      "dtype": "float16",
+      "tf32": false,
+      "steps": 50
+    },
+    {
+      "id": "a5",
+      "label": "bfloat16",
+      "kind": "matmul",
+      "n": 4096,
+      "dtype": "bfloat16",
+      "tf32": false,
+      "steps": 50
+    },
+    {
+      "id": "b",
+      "label": "Forward AMP, channels_last, B64",
+      "kind": "forward",
+      "batch": 64,
+      "amp": true,
+      "channels_last": true,
+      "cudnn_benchmark": false,
+      "steps": 50
+    },
+    {
+      "id": "c1",
+      "label": "Train AMP, channels_last, benchmark=False, B64",
+      "kind": "train",
+      "batch": 64,
+      "amp": true,
+      "channels_last": true,
+      "cudnn_benchmark": false,
+      "steps": 30
+    },
+    {
+      "id": "c2",
+      "label": "Train AMP, channels_last, benchmark=True, B64",
+      "kind": "train",
+      "batch": 64,
+      "amp": true,
+      "channels_last": true,
+      "cudnn_benchmark": true,
+      "steps": 30
+    },
+    {
+      "id": "d",
+      "label": "Train AMP, contiguous, benchmark=True, B64",
+      "kind": "train",
+      "batch": 64,
+      "amp": true,
+      "channels_last": false,
+      "cudnn_benchmark": true,
+      "steps": 30
+    },
+    {
+      "id": "e",
+      "label": "Train float32, contiguous, benchmark=True, B32",
+      "kind": "train",
+      "batch": 32,
+      "amp": false,
+      "channels_last": false,
+      "cudnn_benchmark": true,
+      "steps": 30
+    }
+  ],
+  "argv": [
+    "Food101_CNN\\benchmark\\diagnose_gpu.py",
+    "--matmul-fifth",
+    "default"
+  ],
+  "scope": "random GPU tensors only; no dataset or checkpoint access"
+}

@@ -1,0 +1,33 @@
+{
+  "seed": 42,
+  "results": [
+    {
+      "batch": 32,
+      "status": "ok",
+      "steps": 50,
+      "warmup_steps": 10,
+      "seconds": 28.227499000000535,
+      "images_per_second": 56.682315354965375,
+      "peak_allocated_gib": 1.595794677734375,
+      "peak_reserved_gib": 1.845703125,
+      "free_before_gib": 6.9462890625,
+      "loss_finite": true,
+      "grad_scale_before": 1024.0,
+      "grad_scale_after": 1024.0
+    },
+    {
+      "batch": 64,
+      "status": "ok",
+      "steps": 50,
+      "warmup_steps": 10,
+      "seconds": 60.000079299999925,
+      "images_per_second": 53.33326284453767,
+      "peak_allocated_gib": 2.928985595703125,
+      "peak_reserved_gib": 3.369140625,
+      "free_before_gib": 6.8662109375,
+      "loss_finite": true,
+      "grad_scale_before": 1024.0,
+      "grad_scale_after": 1024.0
+    }
+  ]
+}

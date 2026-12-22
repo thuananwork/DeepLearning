@@ -1,0 +1,840 @@
+{
+  "seed": 42,
+  "results": [
+    {
+      "id": "a1",
+      "label": "float32 TF32 mặc định",
+      "kind": "matmul",
+      "n": 4096,
+      "dtype": "float32",
+      "tf32": false,
+      "steps": 50,
+      "seed": 42,
+      "status": "ok",
+      "warmup_steps": 10,
+      "seconds": 0.5891190999973333,
+      "peak_allocated_gib": 0.1954345703125,
+      "started_at": "2026-12-23T02:23:31.712806+07:00",
+      "ended_at": "2026-12-23T02:23:32.299797+07:00",
+      "telemetry": {
+        "columns": [
+          "timestamp",
+          "clocks.sm",
+          "clocks.mem",
+          "power.draw",
+          "temperature.gpu",
+          "utilization.gpu",
+          "pstate",
+          "clocks_event_reasons.active",
+          "clocks_event_reasons.gpu_idle",
+          "clocks_event_reasons.applications_clocks_setting",
+          "clocks_event_reasons.sw_power_cap",
+          "clocks_event_reasons.hw_slowdown",
+          "clocks_event_reasons.hw_thermal_slowdown",
+          "clocks_event_reasons.hw_power_brake_slowdown",
+          "clocks_event_reasons.sw_thermal_slowdown",
+          "clocks_event_reasons.sync_boost",
+          "clocks_event_reasons.board_limit",
+          "clocks_event_reasons.reliability"
+        ],
+        "all_samples": 2,
+        "timed_samples": 1,
+        "start_epoch": 1797967411.712806,
+        "end_epoch": 1797967412.2997973,
+        "interval_seconds": 1,
+        "raw_csv": "a1-gpu.csv",
+        "clocks.sm": {
+          "median": 1725.0,
+          "min": 1725.0,
+          "max": 1725.0
+        },
+        "clocks.mem": {
+          "median": 6801.0,
+          "min": 6801.0,
+          "max": 6801.0
+        },
+        "power.draw": {
+          "median": 59.34,
+          "min": 59.34,
+          "max": 59.34
+        },
+        "temperature.gpu": {
+          "median": 46.0,
+          "min": 46.0,
+          "max": 46.0
+        },
+        "utilization.gpu": {
+          "median": 2.0,
+          "min": 2.0,
+          "max": 2.0
+        },
+        "pstates": [
+          "P2"
+        ],
+        "active_masks": [
+          "0x0000000000000000"
+        ],
+        "active_reasons": {}
+      },
+      "tflops": 11.664785055570439,
+      "output_finite": true,
+      "effective_matmul_tf32": false
+    },
+    {
+      "id": "a2",
+      "label": "float32 TF32=True",
+      "kind": "matmul",
+      "n": 4096,
+      "dtype": "float32",
+      "tf32": true,
+      "steps": 50,
+      "seed": 42,
+      "status": "ok",
+      "warmup_steps": 10,
+      "seconds": 0.3436151999994763,
+      "peak_allocated_gib": 0.1954345703125,
+      "started_at": "2026-12-23T02:23:33.526867+07:00",
+      "ended_at": "2026-12-23T02:23:33.858959+07:00",
+      "telemetry": {
+        "columns": [
+          "timestamp",
+          "clocks.sm",
+          "clocks.mem",
+          "power.draw",
+          "temperature.gpu",
+          "utilization.gpu",
+          "pstate",
+          "clocks_event_reasons.active",
+          "clocks_event_reasons.gpu_idle",
+          "clocks_event_reasons.applications_clocks_setting",
+          "clocks_event_reasons.sw_power_cap",
+          "clocks_event_reasons.hw_slowdown",
+          "clocks_event_reasons.hw_thermal_slowdown",
+          "clocks_event_reasons.hw_power_brake_slowdown",
+          "clocks_event_reasons.sw_thermal_slowdown",
+          "clocks_event_reasons.sync_boost",
+          "clocks_event_reasons.board_limit",
+          "clocks_event_reasons.reliability"
+        ],
+        "all_samples": 2,
+        "timed_samples": 1,
+        "start_epoch": 1797967413.5268667,
+        "end_epoch": 1797967413.8589592,
+        "interval_seconds": 1,
+        "raw_csv": "a2-gpu.csv",
+        "clocks.sm": {
+          "median": 1905.0,
+          "min": 1905.0,
+          "max": 1905.0
+        },
+        "clocks.mem": {
+          "median": 6801.0,
+          "min": 6801.0,
+          "max": 6801.0
+        },
+        "power.draw": {
+          "median": 105.75,
+          "min": 105.75,
+          "max": 105.75
+        },
+        "temperature.gpu": {
+          "median": 48.0,
+          "min": 48.0,
+          "max": 48.0
+        },
+        "utilization.gpu": {
+          "median": 2.0,
+          "min": 2.0,
+          "max": 2.0
+        },
+        "pstates": [
+          "P2"
+        ],
+        "active_masks": [
+          "0x0000000000000000"
+        ],
+        "active_reasons": {}
+      },
+      "tflops": 19.998963007487657,
+      "output_finite": true,
+      "effective_matmul_tf32": true
+    },
+    {
+      "id": "a3",
+      "label": "float32 TF32=False",
+      "kind": "matmul",
+      "n": 4096,
+      "dtype": "float32",
+      "tf32": false,
+      "steps": 50,
+      "seed": 42,
+      "status": "ok",
+      "warmup_steps": 10,
+      "seconds": 0.5882621999990079,
+      "peak_allocated_gib": 0.1954345703125,
+      "started_at": "2026-12-23T02:23:35.070657+07:00",
+      "ended_at": "2026-12-23T02:23:35.649711+07:00",
+      "telemetry": {
+        "columns": [
+          "timestamp",
+          "clocks.sm",
+          "clocks.mem",
+          "power.draw",
+          "temperature.gpu",
+          "utilization.gpu",
+          "pstate",
+          "clocks_event_reasons.active",
+          "clocks_event_reasons.gpu_idle",
+          "clocks_event_reasons.applications_clocks_setting",
+          "clocks_event_reasons.sw_power_cap",
+          "clocks_event_reasons.hw_slowdown",
+          "clocks_event_reasons.hw_thermal_slowdown",
+          "clocks_event_reasons.hw_power_brake_slowdown",
+          "clocks_event_reasons.sw_thermal_slowdown",
+          "clocks_event_reasons.sync_boost",
+          "clocks_event_reasons.board_limit",
+          "clocks_event_reasons.reliability"
+        ],
+        "all_samples": 2,
+        "timed_samples": 1,
+        "start_epoch": 1797967415.0706568,
+        "end_epoch": 1797967415.6497114,
+        "interval_seconds": 1,
+        "raw_csv": "a3-gpu.csv",
+        "clocks.sm": {
+          "median": 1965.0,
+          "min": 1965.0,
+          "max": 1965.0
+        },
+        "clocks.mem": {
+          "median": 6801.0,
+          "min": 6801.0,
+          "max": 6801.0
+        },
+        "power.draw": {
+          "median": 120.11,
+          "min": 120.11,
+          "max": 120.11
+        },
+        "temperature.gpu": {
+          "median": 49.0,
+          "min": 49.0,
+          "max": 49.0
+        },
+        "utilization.gpu": {
+          "median": 2.0,
+          "min": 2.0,
+          "max": 2.0
+        },
+        "pstates": [
+          "P2"
+        ],
+        "active_masks": [
+          "0x0000000000000600"
+        ],
+        "active_reasons": {
+          "clocks_event_reasons.board_limit": 1,
+          "clocks_event_reasons.reliability": 1
+        }
+      },
+      "tflops": 11.6817767206725,
+      "output_finite": true,
+      "effective_matmul_tf32": false
+    },
+    {
+      "id": "a4",
+      "label": "float16",
+      "kind": "matmul",
+      "n": 4096,
+      "dtype": "float16",
+      "tf32": false,
+      "steps": 50,
+      "seed": 42,
+      "status": "ok",
+      "warmup_steps": 10,
+      "seconds": 0.17025549999743816,
+      "peak_allocated_gib": 0.1016845703125,
+      "started_at": "2026-12-23T02:23:36.860113+07:00",
+      "ended_at": "2026-12-23T02:23:37.025568+07:00",
+      "telemetry": {
+        "columns": [
+          "timestamp",
+          "clocks.sm",
+          "clocks.mem",
+          "power.draw",
+          "temperature.gpu",
+          "utilization.gpu",
+          "pstate",
+          "clocks_event_reasons.active",
+          "clocks_event_reasons.gpu_idle",
+          "clocks_event_reasons.applications_clocks_setting",
+          "clocks_event_reasons.sw_power_cap",
+          "clocks_event_reasons.hw_slowdown",
+          "clocks_event_reasons.hw_thermal_slowdown",
+          "clocks_event_reasons.hw_power_brake_slowdown",
+          "clocks_event_reasons.sw_thermal_slowdown",
+          "clocks_event_reasons.sync_boost",
+          "clocks_event_reasons.board_limit",
+          "clocks_event_reasons.reliability"
+        ],
+        "all_samples": 2,
+        "timed_samples": 1,
+        "start_epoch": 1797967416.8601127,
+        "end_epoch": 1797967417.0255685,
+        "interval_seconds": 1,
+        "raw_csv": "a4-gpu.csv",
+        "clocks.sm": {
+          "median": 1965.0,
+          "min": 1965.0,
+          "max": 1965.0
+        },
+        "clocks.mem": {
+          "median": 6801.0,
+          "min": 6801.0,
+          "max": 6801.0
+        },
+        "power.draw": {
+          "median": 81.05,
+          "min": 81.05,
+          "max": 81.05
+        },
+        "temperature.gpu": {
+          "median": 49.0,
+          "min": 49.0,
+          "max": 49.0
+        },
+        "utilization.gpu": {
+          "median": 2.0,
+          "min": 2.0,
+          "max": 2.0
+        },
+        "pstates": [
+          "P2"
+        ],
+        "active_masks": [
+          "0x0000000000000600"
+        ],
+        "active_reasons": {
+          "clocks_event_reasons.board_limit": 1,
+          "clocks_event_reasons.reliability": 1
+        }
+      },
+      "tflops": 40.36255905802398,
+      "output_finite": true,
+      "effective_matmul_tf32": false
+    },
+    {
+      "id": "a5",
+      "label": "bfloat16",
+      "kind": "matmul",
+      "n": 4096,
+      "dtype": "bfloat16",
+      "tf32": false,
+      "steps": 50,
+      "seed": 42,
+      "status": "ok",
+      "warmup_steps": 10,
+      "seconds": 0.16908580000017537,
+      "peak_allocated_gib": 0.1016845703125,
+      "started_at": "2026-12-23T02:23:38.236213+07:00",
+      "ended_at": "2026-12-23T02:23:38.400344+07:00",
+      "telemetry": {
+        "columns": [
+          "timestamp",
+          "clocks.sm",
+          "clocks.mem",
+          "power.draw",
+          "temperature.gpu",
+          "utilization.gpu",
+          "pstate",
+          "clocks_event_reasons.active",
+          "clocks_event_reasons.gpu_idle",
+          "clocks_event_reasons.applications_clocks_setting",
+          "clocks_event_reasons.sw_power_cap",
+          "clocks_event_reasons.hw_slowdown",
+          "clocks_event_reasons.hw_thermal_slowdown",
+          "clocks_event_reasons.hw_power_brake_slowdown",
+          "clocks_event_reasons.sw_thermal_slowdown",
+          "clocks_event_reasons.sync_boost",
+          "clocks_event_reasons.board_limit",
+          "clocks_event_reasons.reliability"
+        ],
+        "all_samples": 2,
+        "timed_samples": 1,
+        "start_epoch": 1797967418.2362134,
+        "end_epoch": 1797967418.400344,
+        "interval_seconds": 1,
+        "raw_csv": "a5-gpu.csv",
+        "clocks.sm": {
+          "median": 1965.0,
+          "min": 1965.0,
+          "max": 1965.0
+        },
+        "clocks.mem": {
+          "median": 6801.0,
+          "min": 6801.0,
+          "max": 6801.0
+        },
+        "power.draw": {
+          "median": 61.32,
+          "min": 61.32,
+          "max": 61.32
+        },
+        "temperature.gpu": {
+          "median": 49.0,
+          "min": 49.0,
+          "max": 49.0
+        },
+        "utilization.gpu": {
+          "median": 2.0,
+          "min": 2.0,
+          "max": 2.0
+        },
+        "pstates": [
+          "P2"
+        ],
+        "active_masks": [
+          "0x0000000000000600"
+        ],
+        "active_reasons": {
+          "clocks_event_reasons.board_limit": 1,
+          "clocks_event_reasons.reliability": 1
+        }
+      },
+      "tflops": 40.64177875133733,
+      "output_finite": true,
+      "effective_matmul_tf32": false
+    },
+    {
+      "id": "b",
+      "label": "Forward AMP, channels_last, B64",
+      "kind": "forward",
+      "batch": 64,
+      "amp": true,
+      "channels_last": true,
+      "cudnn_benchmark": false,
+      "steps": 50,
+      "seed": 42,
+      "status": "ok",
+      "warmup_steps": 10,
+      "seconds": 1.8356702999990375,
+      "peak_allocated_gib": 0.4467906951904297,
+      "started_at": "2026-12-23T02:23:39.817179+07:00",
+      "ended_at": "2026-12-23T02:23:41.644417+07:00",
+      "telemetry": {
+        "columns": [
+          "timestamp",
+          "clocks.sm",
+          "clocks.mem",
+          "power.draw",
+          "temperature.gpu",
+          "utilization.gpu",
+          "pstate",
+          "clocks_event_reasons.active",
+          "clocks_event_reasons.gpu_idle",
+          "clocks_event_reasons.applications_clocks_setting",
+          "clocks_event_reasons.sw_power_cap",
+          "clocks_event_reasons.hw_slowdown",
+          "clocks_event_reasons.hw_thermal_slowdown",
+          "clocks_event_reasons.hw_power_brake_slowdown",
+          "clocks_event_reasons.sw_thermal_slowdown",
+          "clocks_event_reasons.sync_boost",
+          "clocks_event_reasons.board_limit",
+          "clocks_event_reasons.reliability"
+        ],
+        "all_samples": 3,
+        "timed_samples": 2,
+        "start_epoch": 1797967419.8171794,
+        "end_epoch": 1797967421.6444173,
+        "interval_seconds": 1,
+        "raw_csv": "b-gpu.csv",
+        "clocks.sm": {
+          "median": 1957.5,
+          "min": 1950.0,
+          "max": 1965.0
+        },
+        "clocks.mem": {
+          "median": 6801.0,
+          "min": 6801.0,
+          "max": 6801.0
+        },
+        "power.draw": {
+          "median": 137.22500000000002,
+          "min": 106.15,
+          "max": 168.3
+        },
+        "temperature.gpu": {
+          "median": 54.5,
+          "min": 50.0,
+          "max": 59.0
+        },
+        "utilization.gpu": {
+          "median": 51.0,
+          "min": 2.0,
+          "max": 100.0
+        },
+        "pstates": [
+          "P2"
+        ],
+        "active_masks": [
+          "0x0000000000000604",
+          "0x0000000000000624"
+        ],
+        "active_reasons": {
+          "clocks_event_reasons.sw_power_cap": 2,
+          "clocks_event_reasons.sw_thermal_slowdown": 1,
+          "clocks_event_reasons.board_limit": 2,
+          "clocks_event_reasons.reliability": 2
+        }
+      },
+      "images_per_second": 1743.232431227807,
+      "output_finite": true,
+      "grad_scale_after": null,
+      "optimizer_updates_including_warmup": 0,
+      "effective_matmul_tf32": false
+    },
+    {
+      "id": "c1",
+      "label": "Train AMP, channels_last, benchmark=False, B64",
+      "kind": "train",
+      "batch": 64,
+      "amp": true,
+      "channels_last": true,
+      "cudnn_benchmark": false,
+      "steps": 30,
+      "seed": 42,
+      "status": "ok",
+      "warmup_steps": 10,
+      "seconds": 35.29124830000001,
+      "peak_allocated_gib": 2.93015718460083,
+      "started_at": "2026-12-23T02:23:54.215626+07:00",
+      "ended_at": "2026-12-23T02:24:29.496465+07:00",
+      "telemetry": {
+        "columns": [
+          "timestamp",
+          "clocks.sm",
+          "clocks.mem",
+          "power.draw",
+          "temperature.gpu",
+          "utilization.gpu",
+          "pstate",
+          "clocks_event_reasons.active",
+          "clocks_event_reasons.gpu_idle",
+          "clocks_event_reasons.applications_clocks_setting",
+          "clocks_event_reasons.sw_power_cap",
+          "clocks_event_reasons.hw_slowdown",
+          "clocks_event_reasons.hw_thermal_slowdown",
+          "clocks_event_reasons.hw_power_brake_slowdown",
+          "clocks_event_reasons.sw_thermal_slowdown",
+          "clocks_event_reasons.sync_boost",
+          "clocks_event_reasons.board_limit",
+          "clocks_event_reasons.reliability"
+        ],
+        "all_samples": 47,
+        "timed_samples": 35,
+        "start_epoch": 1797967434.215626,
+        "end_epoch": 1797967469.4964652,
+        "interval_seconds": 1,
+        "raw_csv": "c1-gpu.csv",
+        "clocks.sm": {
+          "median": 1950.0,
+          "min": 1935.0,
+          "max": 1950.0
+        },
+        "clocks.mem": {
+          "median": 6801.0,
+          "min": 6801.0,
+          "max": 6801.0
+        },
+        "power.draw": {
+          "median": 156.59,
+          "min": 136.38,
+          "max": 157.88
+        },
+        "temperature.gpu": {
+          "median": 60.0,
+          "min": 54.0,
+          "max": 62.0
+        },
+        "utilization.gpu": {
+          "median": 99.0,
+          "min": 2.0,
+          "max": 100.0
+        },
+        "pstates": [
+          "P2"
+        ],
+        "active_masks": [
+          "0x0000000000000400",
+          "0x0000000000000600"
+        ],
+        "active_reasons": {
+          "clocks_event_reasons.board_limit": 33,
+          "clocks_event_reasons.reliability": 35
+        }
+      },
+      "images_per_second": 54.40442297984681,
+      "output_finite": true,
+      "grad_scale_after": 1024.0,
+      "optimizer_updates_including_warmup": 40,
+      "effective_matmul_tf32": false
+    },
+    {
+      "id": "c2",
+      "label": "Train AMP, channels_last, benchmark=True, B64",
+      "kind": "train",
+      "batch": 64,
+      "amp": true,
+      "channels_last": true,
+      "cudnn_benchmark": true,
+      "steps": 30,
+      "seed": 42,
+      "status": "ok",
+      "warmup_steps": 10,
+      "seconds": 35.2123313000011,
+      "peak_allocated_gib": 2.93027925491333,
+      "started_at": "2026-12-23T02:24:42.031312+07:00",
+      "ended_at": "2026-12-23T02:25:17.240314+07:00",
+      "telemetry": {
+        "columns": [
+          "timestamp",
+          "clocks.sm",
+          "clocks.mem",
+          "power.draw",
+          "temperature.gpu",
+          "utilization.gpu",
+          "pstate",
+          "clocks_event_reasons.active",
+          "clocks_event_reasons.gpu_idle",
+          "clocks_event_reasons.applications_clocks_setting",
+          "clocks_event_reasons.sw_power_cap",
+          "clocks_event_reasons.hw_slowdown",
+          "clocks_event_reasons.hw_thermal_slowdown",
+          "clocks_event_reasons.hw_power_brake_slowdown",
+          "clocks_event_reasons.sw_thermal_slowdown",
+          "clocks_event_reasons.sync_boost",
+          "clocks_event_reasons.board_limit",
+          "clocks_event_reasons.reliability"
+        ],
+        "all_samples": 47,
+        "timed_samples": 35,
+        "start_epoch": 1797967482.0313125,
+        "end_epoch": 1797967517.2403135,
+        "interval_seconds": 1,
+        "raw_csv": "c2-gpu.csv",
+        "clocks.sm": {
+          "median": 1935.0,
+          "min": 1935.0,
+          "max": 1935.0
+        },
+        "clocks.mem": {
+          "median": 6801.0,
+          "min": 6801.0,
+          "max": 6801.0
+        },
+        "power.draw": {
+          "median": 159.4,
+          "min": 129.71,
+          "max": 160.26
+        },
+        "temperature.gpu": {
+          "median": 64.0,
+          "min": 63.0,
+          "max": 65.0
+        },
+        "utilization.gpu": {
+          "median": 99.0,
+          "min": 98.0,
+          "max": 100.0
+        },
+        "pstates": [
+          "P2"
+        ],
+        "active_masks": [
+          "0x0000000000000400"
+        ],
+        "active_reasons": {
+          "clocks_event_reasons.reliability": 35
+        }
+      },
+      "images_per_second": 54.526352817768135,
+      "output_finite": true,
+      "grad_scale_after": 1024.0,
+      "optimizer_updates_including_warmup": 40,
+      "effective_matmul_tf32": false
+    },
+    {
+      "id": "d",
+      "label": "Train AMP, contiguous, benchmark=True, B64",
+      "kind": "train",
+      "batch": 64,
+      "amp": true,
+      "channels_last": false,
+      "cudnn_benchmark": true,
+      "steps": 30,
+      "seed": 42,
+      "status": "ok",
+      "warmup_steps": 10,
+      "seconds": 3.928932099999656,
+      "peak_allocated_gib": 2.92753267288208,
+      "started_at": "2026-12-23T02:25:30.794362+07:00",
+      "ended_at": "2026-12-23T02:25:34.721587+07:00",
+      "telemetry": {
+        "columns": [
+          "timestamp",
+          "clocks.sm",
+          "clocks.mem",
+          "power.draw",
+          "temperature.gpu",
+          "utilization.gpu",
+          "pstate",
+          "clocks_event_reasons.active",
+          "clocks_event_reasons.gpu_idle",
+          "clocks_event_reasons.applications_clocks_setting",
+          "clocks_event_reasons.sw_power_cap",
+          "clocks_event_reasons.hw_slowdown",
+          "clocks_event_reasons.hw_thermal_slowdown",
+          "clocks_event_reasons.hw_power_brake_slowdown",
+          "clocks_event_reasons.sw_thermal_slowdown",
+          "clocks_event_reasons.sync_boost",
+          "clocks_event_reasons.board_limit",
+          "clocks_event_reasons.reliability"
+        ],
+        "all_samples": 17,
+        "timed_samples": 4,
+        "start_epoch": 1797967530.7943623,
+        "end_epoch": 1797967534.7215872,
+        "interval_seconds": 1,
+        "raw_csv": "d-gpu.csv",
+        "clocks.sm": {
+          "median": 1927.5,
+          "min": 1920.0,
+          "max": 1950.0
+        },
+        "clocks.mem": {
+          "median": 6801.0,
+          "min": 6801.0,
+          "max": 6801.0
+        },
+        "power.draw": {
+          "median": 192.03500000000003,
+          "min": 148.46,
+          "max": 207.35
+        },
+        "temperature.gpu": {
+          "median": 66.0,
+          "min": 58.0,
+          "max": 67.0
+        },
+        "utilization.gpu": {
+          "median": 99.0,
+          "min": 1.0,
+          "max": 100.0
+        },
+        "pstates": [
+          "P2"
+        ],
+        "active_masks": [
+          "0x0000000000000004",
+          "0x0000000000000624"
+        ],
+        "active_reasons": {
+          "clocks_event_reasons.sw_power_cap": 4,
+          "clocks_event_reasons.sw_thermal_slowdown": 1,
+          "clocks_event_reasons.board_limit": 1,
+          "clocks_event_reasons.reliability": 1
+        }
+      },
+      "images_per_second": 488.68240812819545,
+      "output_finite": true,
+      "grad_scale_after": 1024.0,
+      "optimizer_updates_including_warmup": 40,
+      "effective_matmul_tf32": false
+    },
+    {
+      "id": "e",
+      "label": "Train float32, contiguous, benchmark=True, B32",
+      "kind": "train",
+      "batch": 32,
+      "amp": false,
+      "channels_last": false,
+      "cudnn_benchmark": true,
+      "steps": 30,
+      "seed": 42,
+      "status": "ok",
+      "warmup_steps": 10,
+      "seconds": 3.7171615999977803,
+      "peak_allocated_gib": 2.798394203186035,
+      "started_at": "2026-12-23T02:25:39.144933+07:00",
+      "ended_at": "2026-12-23T02:25:42.861114+07:00",
+      "telemetry": {
+        "columns": [
+          "timestamp",
+          "clocks.sm",
+          "clocks.mem",
+          "power.draw",
+          "temperature.gpu",
+          "utilization.gpu",
+          "pstate",
+          "clocks_event_reasons.active",
+          "clocks_event_reasons.gpu_idle",
+          "clocks_event_reasons.applications_clocks_setting",
+          "clocks_event_reasons.sw_power_cap",
+          "clocks_event_reasons.hw_slowdown",
+          "clocks_event_reasons.hw_thermal_slowdown",
+          "clocks_event_reasons.hw_power_brake_slowdown",
+          "clocks_event_reasons.sw_thermal_slowdown",
+          "clocks_event_reasons.sync_boost",
+          "clocks_event_reasons.board_limit",
+          "clocks_event_reasons.reliability"
+        ],
+        "all_samples": 8,
+        "timed_samples": 4,
+        "start_epoch": 1797967539.1449332,
+        "end_epoch": 1797967542.8611138,
+        "interval_seconds": 1,
+        "raw_csv": "e-gpu.csv",
+        "clocks.sm": {
+          "median": 1920.0,
+          "min": 1905.0,
+          "max": 1935.0
+        },
+        "clocks.mem": {
+          "median": 6801.0,
+          "min": 6801.0,
+          "max": 6801.0
+        },
+        "power.draw": {
+          "median": 201.555,
+          "min": 135.61,
+          "max": 205.9
+        },
+        "temperature.gpu": {
+          "median": 67.0,
+          "min": 66.0,
+          "max": 68.0
+        },
+        "utilization.gpu": {
+          "median": 100.0,
+          "min": 44.0,
+          "max": 100.0
+        },
+        "pstates": [
+          "P2"
+        ],
+        "active_masks": [
+          "0x0000000000000404"
+        ],
+        "active_reasons": {
+          "clocks_event_reasons.sw_power_cap": 4,
+          "clocks_event_reasons.reliability": 4
+        }
+      },
+      "images_per_second": 258.26157248599935,
+      "output_finite": true,
+      "grad_scale_after": null,
+      "optimizer_updates_including_warmup": 40,
+      "effective_matmul_tf32": false
+    }
+  ]
+}

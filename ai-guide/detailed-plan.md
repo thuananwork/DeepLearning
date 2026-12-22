@@ -185,3 +185,20 @@ Dàn ý từng phần: xem `report-outline.md`.
 5. 03 đến 07/01: chốt mô hình, chạy test một lần, ROC/AUC/threshold, Grad-CAM, phân tích món nhầm.
 6. 07 đến 10/01: slide, hoàn thiện báo cáo Word (An tự viết), nộp slide Classroom. 10 đến 17/01 luyện vấn đáp, thuyết trình 17/01. Chỉnh sửa và nộp cổng Viện trước 01/02.
 Rủi ro lớn nhất: chạy thí nghiệm nhanh hơn việc hiểu. Quy tắc: mỗi thí nghiệm lớn phải sau bài học tương ứng và An trả lời được câu kiểm tra.
+
+## Kết quả Task 06 trên máy desktop (23/12/2026)
+- Môi trường: RTX 3070 8 GB, Python 3.12.10, torch 2.10.0+cu128, torchvision 0.25.0+cu128, CUDA dùng được. Food-101 đủ 101.000 ảnh, kích thước byte từng file khớp laptop (0 sai lệch), ba CSV chia tập đủ đường dẫn. Tải mất khoảng 27 phút, cả task 38 phút 32 giây.
+- Đọc dữ liệu: 456 ảnh/giây (4 worker), 1.485 (8), 1.597 (10).
+- ResNet-50 (AMP fp16, channels_last): 56,7 ảnh/giây ở batch 32 và 53,3 ở batch 64, ước tính 20 phút mỗi epoch.
+- Nghi vấn (rà soát đối lập): con số GPU thấp bất thường so với card này (thường vài trăm ảnh/giây) và batch 64 chậm hơn batch 32. Chưa quyết định giảm số lớp. Chạy Task 07 chẩn đoán (xung nhịp GPU, công suất, nhiệt độ, tiến trình khác, so các cấu hình) rồi mới quyết.
+- Quản lý file: code và kết quả của Task 06 nằm ở máy desktop (Food101_CNN/benchmark, results/runs/05-gpu-benchmark, tools/requirements-gpu.txt), phải chép về laptop rồi commit từ laptop. Máy desktop không có tài khoản GitHub của An.
+
+## Kết quả Task 06 trên desktop RTX 3070 (23/12/2026, đọc từ báo cáo Codex)
+- Đạt: Python 3.12.10, torch 2.10.0+cu128, torchvision 0.25.0+cu128, GPU hoạt động (fp16 và bf16 đều chạy). Food-101 tải đủ 101.000 ảnh, MD5 tệp nén 85eeb15f3717b99a5da872d97d918f87 đạt, 0 sai lệch kích thước so với laptop, 3 CSV chia tập đủ đường dẫn. Đọc ảnh 10 worker: 1.597 ảnh/giây (CPU không phải nút cổ chai). VRAM ResNet-50 batch 64: 2,9 GiB (còn dư).
+- Bất thường chưa chấp nhận: ResNet-50 chỉ 56,7 ảnh/giây (batch 32) và 53,3 (batch 64) dù đã dùng AMP, ước 20 phút mỗi epoch. Nguồn đo công khai (Puget Systems, TensorFlow, fp32) cho RTX 3070 khoảng 258 ảnh/giây. Nghi ngờ GPU bị hạ xung, có tiến trình khác dùng GPU, gói điện năng, hoặc AMP không hiệu quả. Chưa quyết định số lớp cho tới khi chạy Task 07 (chẩn đoán).
+- Quy trình: máy desktop chỉ chạy, không có tài khoản GitHub của An. Code và kết quả tạo ở desktop được nén bằng tar, chép về laptop (USB, Zalo hoặc Drive), giải nén vào gốc repo, commit và push từ laptop. Codex trên desktop chạy bằng Codex CLI.
+
+## Kết quả Task 07 chẩn đoán GPU (23/12/2026, từ tóm tắt Codex)
+- Nguyên nhân chậm: dùng channels_last. ResNet-50, AMP float16, batch 64: có channels_last 54,53 ảnh/giây; bỏ channels_last 488,68 ảnh/giây (nhanh 8,96 lần). cudnn.benchmark bật hay tắt gần như không đổi. Hai lượt chậm không bị hạ xung (GPU 99%, xung 1.935 đến 1.950 MHz, không có cờ hạ xung nhiệt hay công suất). Chưa biết phép toán hay thư viện cụ thể gây chậm.
+- Hệ quả: ước tính ResNet-50 khoảng 68.033 / 488,68 = 139 giây mỗi epoch (khoảng 2,3 phút, chưa gồm validation và lưu), đạt mốc dưới 6 phút nên có thể giữ đủ 101 lớp. Quyết định này vẫn phải kiểm lại bằng đo một epoch thật.
+- Quy tắc mới cho máy desktop (torch 2.10.0+cu128): KHÔNG dùng channels_last. Các mô hình khác (EfficientNet, ViT) cần đo lại tốc độ trước khi chạy dài.

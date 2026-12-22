@@ -1,0 +1,23 @@
+Sample start: 2026-12-23T02:26:06.3868899+07:00; elapsed seconds: 1.0999929; logical CPUs: 16
+Only processes with readable CPU counters in both samples are ranked; protected or new processes are excluded.
+
+   Id ProcessName         CPU_percent_machine CPU_percent_one_core WorkingSet_MiB
+   -- -----------         ------------------- -------------------- --------------
+ 7208 UltraViewer_Desktop               0.444                7.102          132.7
+ 8728 powershell                        0.355                5.682             76
+ 5804 powershell                            0                    0           81.2
+10296 powershell                            0                    0           64.4
+ 3120 python                                0                    0           16.7
+12932 powershell                            0                    0           87.1
+11888 powershell                            0                    0           77.9
+13068 node                                  0                    0             38
+ 4724 node                                  0                    0           38.1
+13896 MSI.TerminalServer                    0                    0            2.6
+ 6080 OpenConsole                           0                    0             12
+ 9728 nvcontainer                           0                    0           92.2
+ 9596 nvcontainer                           0                    0           18.5
+ 7752 python                                0                    0            4.3
+12512 UniKeyNT                              0                    0           15.1
+
+
+

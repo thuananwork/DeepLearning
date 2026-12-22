@@ -1,0 +1,22 @@
+Sample start: 2026-12-23T02:23:26.8913442+07:00; elapsed seconds: 1.0962102; logical CPUs: 16
+
+  Id ProcessName CPU_percent_machine CPU_percent_one_core WorkingSet_MiB
+  -- ----------- ------------------- -------------------- --------------
+2216 svchost                       0                    0           12.8
+2164 svchost                       0                    0           13.3
+2240 svchost                       0                    0           19.9
+2688 svchost                       0                    0            9.8
+2472 svchost                       0                    0           11.3
+2000 svchost                       0                    0           31.9
+1860 svchost                       0                    0             14
+2012 svchost                       0                    0           25.7
+2148 svchost                       0                    0           40.8
+2132 svchost                       0                    0           33.8
+3084 svchost                       0                    0           29.3
+3076 svchost                       0                    0           25.6
+3216 svchost                       0                    0           22.8
+3708 svchost                       0                    0           28.2
+3700 svchost                       0                    0           10.1
+
+
+

@@ -1,0 +1,35 @@
+{
+  "seed": 42,
+  "python": "3.12.10",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "torch": "2.10.0+cu128",
+  "torchvision": "0.25.0+cu128",
+  "cuda_runtime": "12.8",
+  "cuda_available": true,
+  "cuda_index": "cu128",
+  "free_disk_gib": 189.29580688476562,
+  "gpu": "NVIDIA GeForce RTX 3070",
+  "vram_gib": 7.99951171875,
+  "compute_capability": [
+    8,
+    6
+  ],
+  "bfloat16_native": true,
+  "matmul": {
+    "float32": {
+      "ok": true,
+      "relative_l2_error": 0.0,
+      "device": "cuda:0"
+    },
+    "float16": {
+      "ok": true,
+      "relative_l2_error": 0.0003581800265237689,
+      "device": "cuda:0"
+    },
+    "bfloat16": {
+      "ok": true,
+      "relative_l2_error": 0.0028904948849231005,
+      "device": "cuda:0"
+    }
+  }
+}

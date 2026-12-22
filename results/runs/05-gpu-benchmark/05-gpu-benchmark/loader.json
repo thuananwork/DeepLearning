@@ -1,0 +1,38 @@
+{
+  "seed": 42,
+  "results": [
+    {
+      "workers": 4,
+      "batch": 64,
+      "images": 3008,
+      "seconds": 6.596056400001544,
+      "images_per_second": 456.03006062824085,
+      "startup_and_warmup_seconds": 9.717179499999475,
+      "warmup_batches": 4,
+      "pin_memory": true,
+      "prefetch_factor": 2
+    },
+    {
+      "workers": 8,
+      "batch": 64,
+      "images": 3008,
+      "seconds": 2.026255000000674,
+      "images_per_second": 1484.5120678290734,
+      "startup_and_warmup_seconds": 18.452760399999534,
+      "warmup_batches": 4,
+      "pin_memory": true,
+      "prefetch_factor": 2
+    },
+    {
+      "workers": 10,
+      "batch": 64,
+      "images": 3008,
+      "seconds": 1.8838631999969948,
+      "images_per_second": 1596.7189125010768,
+      "startup_and_warmup_seconds": 23.04850499999884,
+      "warmup_batches": 4,
+      "pin_memory": true,
+      "prefetch_factor": 2
+    }
+  ]
+}

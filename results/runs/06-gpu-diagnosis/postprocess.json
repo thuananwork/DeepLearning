@@ -1,0 +1,15 @@
+{
+  "seed": 42,
+  "finalized_at": "2026-12-23T02:27:48.550853+07:00",
+  "script_sha256": "d09430c1814fdccd3200de8306b850b0d1acc00080092be1883a27acd58fcb26",
+  "changes_after_gpu_run": [
+    "Fixed CPU delta rounding from Math.Max(0, delta) to Math.Max(0.0, delta); excluded unreadable counters.",
+    "Captured replacement CPU snapshot after GPU run at P8; retained original snapshot.",
+    "Made forward no-grad context explicit via torch.no_grad; executed torch.set_grad_enabled(False) has the same effect.",
+    "Expanded Vietnamese report from recorded measurements; no GPU benchmark rerun."
+  ],
+  "supplemental_snapshot_time": "2026-12-23T02:26:05+07:00",
+  "original_cpu_snapshot_valid": false,
+  "replacement_cpu_snapshot": "post-benchmark-idle-top15-cpu.txt",
+  "replacement_gpu_snapshot": "post-benchmark-idle-nvidia-smi.txt"
+}

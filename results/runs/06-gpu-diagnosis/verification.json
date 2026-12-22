@@ -1,0 +1,74 @@
+{
+  "seed": 42,
+  "verified_at": "2026-12-23T02:28:16.123023+07:00",
+  "syntax": "pass",
+  "measurement_count": 10,
+  "checks": [
+    {
+      "id": "a1",
+      "throughput_formula": "pass",
+      "raw_telemetry_recomputed": "pass",
+      "timed_samples": 1
+    },
+    {
+      "id": "a2",
+      "throughput_formula": "pass",
+      "raw_telemetry_recomputed": "pass",
+      "timed_samples": 1
+    },
+    {
+      "id": "a3",
+      "throughput_formula": "pass",
+      "raw_telemetry_recomputed": "pass",
+      "timed_samples": 1
+    },
+    {
+      "id": "a4",
+      "throughput_formula": "pass",
+      "raw_telemetry_recomputed": "pass",
+      "timed_samples": 1
+    },
+    {
+      "id": "a5",
+      "throughput_formula": "pass",
+      "raw_telemetry_recomputed": "pass",
+      "timed_samples": 1
+    },
+    {
+      "id": "b",
+      "throughput_formula": "pass",
+      "raw_telemetry_recomputed": "pass",
+      "timed_samples": 2
+    },
+    {
+      "id": "c1",
+      "throughput_formula": "pass",
+      "raw_telemetry_recomputed": "pass",
+      "timed_samples": 35
+    },
+    {
+      "id": "c2",
+      "throughput_formula": "pass",
+      "raw_telemetry_recomputed": "pass",
+      "timed_samples": 35
+    },
+    {
+      "id": "d",
+      "throughput_formula": "pass",
+      "raw_telemetry_recomputed": "pass",
+      "timed_samples": 4
+    },
+    {
+      "id": "e",
+      "throughput_formula": "pass",
+      "raw_telemetry_recomputed": "pass",
+      "timed_samples": 4
+    }
+  ],
+  "progress_ascii_and_monotonic": "pass",
+  "stderr_empty": "pass",
+  "no_dataset_loader_in_source": "pass",
+  "report_completed": "pass",
+  "source_sha256": "d09430c1814fdccd3200de8306b850b0d1acc00080092be1883a27acd58fcb26",
+  "known_limitation": "Original pre-benchmark CPU snapshot had rounding/missing-counter errors; replacement captured only after benchmark."
+}

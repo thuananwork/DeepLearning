@@ -25,3 +25,15 @@ Bạn đang giúp một học viên thạc sĩ làm đồ án môn Mạng nơ-ro
 - Mọi script huấn luyện, chọn tham số, chọn checkpoint chỉ được đọc `data/splits/train.csv` và `data/splits/val.csv`.
 - `data/splits/test.csv` chỉ được đọc bởi một script riêng cho bước kết luận (ví dụ `final_test.py`), chạy một lần với mô hình đã chốt, và script này ghi lại thời điểm chạy vào báo cáo.
 - Không giải mã ảnh test trong các bước benchmark hay thử nghiệm.
+
+## Báo tiến độ cho việc chạy lâu (thêm 23/12/2026)
+Áp dụng khi việc dự kiến chạy hơn khoảng 5 phút. Codex ghi một tệp `progress.txt` (đường dẫn do prompt chỉ định), chỉ dùng ký tự ASCII không dấu, mỗi dòng một bản ghi, cột ngăn bởi dấu `|`, không dùng dấu `|` trong nội dung:
+- Dòng đầu: `START|2026-12-23T10:00:00` (giờ địa phương, định dạng yyyy-MM-ddTHH:mm:ss).
+- Mỗi lần xong một phần: `done|total|HH:mm:ss|noi dung ngan`. done và total là số nguyên (đơn vị công việc, ví dụ số ảnh hoặc số bước có trọng số), done tăng dần.
+- Cập nhật ít nhất mỗi vài phút trong vòng lặp dài (ví dụ cứ 1.000 đến 2.000 ảnh).
+- Dòng cuối: `DONE|HH:mm:ss|tom tat` khi xong, hoặc `STOP|HH:mm:ss|ly do` khi dừng vì lỗi.
+Ghi tệp bằng cách ghi nối thêm dòng (append), không ghi đè.
+
+## Quy tắc riêng cho máy desktop RTX 3070 (thêm 23/12/2026)
+- Không bật channels_last khi huấn luyện (đo được chậm hơn khoảng 9 lần trên môi trường torch 2.10.0+cu128 này). Dùng AMP float16, batch 64 cho ResNet-50.
+- Mô hình mới (EfficientNet, ViT): đo nhanh khoảng 30 bước trước khi chạy dài để chắc chắn không bị chậm bất thường.

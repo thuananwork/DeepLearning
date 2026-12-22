@@ -1,0 +1,2 @@
+name, driver_version, pstate, clocks.current.sm [MHz], clocks.max.sm [MHz], clocks.current.memory [MHz], clocks.max.memory [MHz], power.draw [W], power.limit [W], temperature.gpu, utilization.gpu [%], memory.used [MiB], pcie.link.gen.current, pcie.link.width.current, clocks_event_reasons.active
+NVIDIA GeForce RTX 3070, 617.42, P8, 210 MHz, 2100 MHz, 405 MHz, 7001 MHz, 10.25 W, 220.00 W, 44, 11 %, 621 MiB, 1, 16, 0x0000000000000001
